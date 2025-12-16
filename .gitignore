@@ -1,0 +1,9 @@
+.vscode/
+
+DATA/
+
+Create Data.ipynb
+Data Cleaning.ipynb
+EDA.ipynb
+ExcelToCSV.ipynb
+Merge Data.ipynb
